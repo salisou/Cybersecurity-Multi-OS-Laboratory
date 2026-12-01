@@ -1,0 +1,26 @@
+# Dati locali e segreti
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+*.bak
+*.vdi
+*.vhd
+*.vhdx
+*.vmdk
+*.ova
+*.ovf
+*.iso
+*.qcow2
+*.vbox
+*.vmx
+*.nvram
+*.vmsd
+*.vmsn
+*.vmem
+shared/*
+!shared/.gitkeep
+virtual-machines/**/artifacts/
+.DS_Store
+Thumbs.db
