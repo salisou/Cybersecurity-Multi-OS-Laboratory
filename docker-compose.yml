@@ -1,0 +1,99 @@
+name: cybersecurity-multi-os-lab
+
+services:
+  kali:
+    build: { context: ./images/kali }
+    container_name: cyberlab-kali
+    hostname: kali
+    stdin_open: true
+    tty: true
+    init: true
+    working_dir: /work
+    volumes: [ "./shared:/work" ]
+    networks: [ cyberlab ]
+    security_opt: [ "no-new-privileges:true" ]
+    cap_drop: [ "ALL" ]
+    cap_add: [ "NET_RAW", "NET_ADMIN" ]
+    command: ["sleep", "infinity"]
+    restart: unless-stopped
+
+  ubuntu:
+    build: { context: ./images/ubuntu }
+    container_name: cyberlab-ubuntu
+    hostname: ubuntu
+    stdin_open: true
+    tty: true
+    init: true
+    working_dir: /work
+    volumes: [ "./shared:/work" ]
+    networks: [ cyberlab ]
+    security_opt: [ "no-new-privileges:true" ]
+    cap_drop: [ "ALL" ]
+    command: ["sleep", "infinity"]
+    restart: unless-stopped
+
+  debian:
+    build: { context: ./images/debian }
+    container_name: cyberlab-debian
+    hostname: debian
+    stdin_open: true
+    tty: true
+    init: true
+    working_dir: /work
+    volumes: [ "./shared:/work" ]
+    networks: [ cyberlab ]
+    security_opt: [ "no-new-privileges:true" ]
+    cap_drop: [ "ALL" ]
+    command: ["sleep", "infinity"]
+    restart: unless-stopped
+
+  parrot:
+    build: { context: ./images/parrot }
+    container_name: cyberlab-parrot
+    hostname: parrot
+    stdin_open: true
+    tty: true
+    init: true
+    working_dir: /work
+    volumes: [ "./shared:/work" ]
+    networks: [ cyberlab ]
+    security_opt: [ "no-new-privileges:true" ]
+    cap_drop: [ "ALL" ]
+    command: ["sleep", "infinity"]
+    restart: unless-stopped
+
+  alpine:
+    build: { context: ./images/alpine }
+    container_name: cyberlab-alpine
+    hostname: alpine
+    stdin_open: true
+    tty: true
+    init: true
+    working_dir: /work
+    volumes: [ "./shared:/work" ]
+    networks: [ cyberlab ]
+    security_opt: [ "no-new-privileges:true" ]
+    cap_drop: [ "ALL" ]
+    command: ["sleep", "infinity"]
+    restart: unless-stopped
+
+  fedora:
+    build: { context: ./images/fedora }
+    container_name: cyberlab-fedora
+    hostname: fedora
+    stdin_open: true
+    tty: true
+    init: true
+    working_dir: /work
+    volumes: [ "./shared:/work" ]
+    networks: [ cyberlab ]
+    security_opt: [ "no-new-privileges:true" ]
+    cap_drop: [ "ALL" ]
+    command: ["sleep", "infinity"]
+    restart: unless-stopped
+
+networks:
+  cyberlab:
+    name: cyberlab-network
+    driver: bridge
+    internal: false
