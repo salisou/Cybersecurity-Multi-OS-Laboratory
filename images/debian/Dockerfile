@@ -1,8 +1,5 @@
-FROM debian:12-slim
+FROM debian:13-slim
 ENV DEBIAN_FRONTEND=noninteractive
-RUN apt-get update && apt-get install -y --no-install-recommends \
-    bash ca-certificates curl wget iproute2 iputils-ping dnsutils \
-    netcat-openbsd tcpdump python3 python3-pip git vim-tiny procps \
-    && apt-get clean && rm -rf /var/lib/apt/lists/*
+RUN apt-get update && apt-get install -y --no-install-recommends bash ca-certificates curl wget iproute2 iputils-ping dnsutils netcat-openbsd tcpdump python3 python3-pip git vim-tiny procps && apt-get clean && rm -rf /var/lib/apt/lists/*
 WORKDIR /work
-CMD ["sleep", "infinity"]
+CMD ["sleep","infinity"]
