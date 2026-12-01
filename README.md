@@ -30,7 +30,7 @@ I container Linux condividono il kernel Linux fornito dall'ambiente Docker/WSL2:
 - `images/`: Dockerfile per ciascuna distribuzione.
 - `scripts/powershell/`: gestione e diagnostica del laboratorio.
 - `virtual-machines/`: schede di progetto e configurazione delle VM.
-- `docs/`: architettura, installazione, rete, sicurezza e troubleshooting.
+- `docs/`: architettura, installazione, rete, sicurezza, VM, immagini Docker e troubleshooting.
 - `labs/`: esercitazioni pratiche.
 - `shared/`: area condivisa locale (i dati di lavoro non sono inclusi nel repository).
 
@@ -54,7 +54,7 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 .\scripts\powershell\Start-Lab.ps1
 ```
 
-Per l'avvio e gli altri comandi consultare [la guida di installazione](docs/INSTALLAZIONE.md) e [gli script PowerShell](docs/POWERSHELL.md).
+Per l'avvio e gli altri comandi consultare [la guida di installazione](docs/INSTALLAZIONE.md), [gli script PowerShell](docs/POWERSHELL.md), [l'architettura](docs/ARCHITETTURA.md), [la sicurezza di rete](docs/RETE-E-SICUREZZA.md), [la progettazione VM](docs/VM-SETUP.md) e [l'inventario per la Fase 3](docs/FASE-3-INVENTARIO.md).
 
 ## Sicurezza: regole non negoziabili
 
@@ -76,6 +76,12 @@ Per l'avvio e gli altri comandi consultare [la guida di installazione](docs/INST
 - [ ] Fase 7 — installazione e validazione sul PC ospitante (richiede verifiche locali).
 
 Le caselle indicano la documentazione e i file predisposti nel repository, non l'installazione effettiva sul PC.
+
+## Documentazione tecnica
+
+- [Versioni e fonti delle immagini Docker](docs/IMMAGINI-DOCKER.md)
+- [Troubleshooting](docs/TROUBLESHOOTING.md)
+- [Laboratori pratici](labs/README.md)
 
 ## Licenze e immagini
 
