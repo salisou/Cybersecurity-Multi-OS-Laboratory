@@ -13,7 +13,7 @@ services:
     networks: [ cyberlab ]
     security_opt: [ "no-new-privileges:true" ]
     cap_drop: [ "ALL" ]
-    cap_add: [ "NET_RAW", "NET_ADMIN" ]
+    cap_add: [ "NET_RAW" ]
     command: ["sleep", "infinity"]
     restart: unless-stopped
 
@@ -29,6 +29,7 @@ services:
     networks: [ cyberlab ]
     security_opt: [ "no-new-privileges:true" ]
     cap_drop: [ "ALL" ]
+    cap_add: [ "NET_RAW" ]
     command: ["sleep", "infinity"]
     restart: unless-stopped
 
@@ -44,6 +45,7 @@ services:
     networks: [ cyberlab ]
     security_opt: [ "no-new-privileges:true" ]
     cap_drop: [ "ALL" ]
+    cap_add: [ "NET_RAW" ]
     command: ["sleep", "infinity"]
     restart: unless-stopped
 
@@ -59,6 +61,7 @@ services:
     networks: [ cyberlab ]
     security_opt: [ "no-new-privileges:true" ]
     cap_drop: [ "ALL" ]
+    cap_add: [ "NET_RAW" ]
     command: ["sleep", "infinity"]
     restart: unless-stopped
 
@@ -74,6 +77,7 @@ services:
     networks: [ cyberlab ]
     security_opt: [ "no-new-privileges:true" ]
     cap_drop: [ "ALL" ]
+    cap_add: [ "NET_RAW" ]
     command: ["sleep", "infinity"]
     restart: unless-stopped
 
@@ -89,6 +93,7 @@ services:
     networks: [ cyberlab ]
     security_opt: [ "no-new-privileges:true" ]
     cap_drop: [ "ALL" ]
+    cap_add: [ "NET_RAW" ]
     command: ["sleep", "infinity"]
     restart: unless-stopped
 
@@ -96,4 +101,3 @@ networks:
   cyberlab:
     name: cyberlab-network
     driver: bridge
-    internal: false
