@@ -163,7 +163,7 @@ function Invoke-LabCompose {
         [string[]]$Arguments = @()
     )
 
-    $blockedArguments = @('down', 'rm', 'prune', 'volume', '--volumes', '-v', '--remove-orphans')
+    $blockedArguments = @('down', 'rm', 'prune', 'volume', '--volumes', '-v', '--remove-orphans', '--force-recreate', '--renew-anon-volumes', '--rmi')
 
     foreach ($argument in $Arguments) {
         if ($blockedArguments -contains $argument.ToLowerInvariant()) {
