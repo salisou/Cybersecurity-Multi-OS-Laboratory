@@ -54,7 +54,7 @@ Il test PowerShell controlla la root, il file Compose, i sei Dockerfile, la cart
 - Lo stato usa `docker compose ps --all`.
 - I log usano `docker compose logs`.
 - La shell usa `docker compose exec`.
-- Il modulo limita le operazioni Compose ammesse e blocca argomenti distruttivi come `down`, `rm`, `prune`, `volume`, `--volumes` e `-v`.
+- Il modulo limita le operazioni Compose ammesse e blocca argomenti distruttivi come `down`, `rm`, `prune`, `volume`, `--volumes`, `-v`, `--remove-orphans`, `--force-recreate`, `--renew-anon-volumes` e `--rmi`.
 - Nessuno script elimina container, immagini, volumi o file.
 - I dati didattici persistenti vanno salvati in `shared`, montata nei container in `/work`.
 
